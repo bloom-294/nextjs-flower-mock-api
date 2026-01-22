@@ -1,0 +1,12 @@
+{
+  "name": "nextjs-flower-mock-api",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "start": "json-server --watch db.json --port $PORT --host 0.0.0.0",
+    "dev": "json-server --watch db.json --port 8000"
+  },
+  "dependencies": {
+    "json-server": "^0.17.1"
+  }
+}
